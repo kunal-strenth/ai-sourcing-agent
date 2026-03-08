@@ -5,3 +5,4 @@ python-dotenv
 pillow
 google-genai
 requests
+openpyxl
