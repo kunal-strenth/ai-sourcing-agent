@@ -1,0 +1,7 @@
+streamlit==1.32.0
+pandas
+pymupdf
+python-dotenv
+pillow
+google-genai
+requests
